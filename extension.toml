@@ -8,4 +8,4 @@ repository = "https://github.com/igordreher/zed-hlsl"
 
 [grammars.hlsl]
 repository = "https://github.com/tree-sitter-grammars/tree-sitter-hlsl"
-commit = "5d788a46727c8199a7c63a3c849092e0364375b6"
+commit = "bab9111922d53d43668fabb61869bec51bbcb915"
